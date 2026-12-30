@@ -3,395 +3,241 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Salah Derbas | Senior Full Stack Developer</title>
-  <meta name="description"
-    content="Portfolio of Salah Derbas - Senior Full Stack Developer: Laravel, PHP, React, MySQL, SaaS platforms, REST APIs and payment integrations.">
-  <meta name="keywords" content="Salah Derbas, Full Stack Developer, Laravel, PHP, React, MySQL, REST API, Portfolio">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salah Derbas | AI Software Engineer, Full Stack</title>
+  <meta name="description" content="Salah Derbas is an AI software engineer and senior full stack developer in Amman. He builds SaaS platforms with Laravel, Node.js, React and Next.js, and puts Claude and OpenAI models to work inside them.">
   <meta name="author" content="Salah Derbas">
-  <link rel="icon" type="image/x-icon" href="assets/images/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Salah Derbas, AI Software Engineer">
+  <meta property="og:description" content="SaaS platforms with AI inside, built with Laravel, Node.js, React and Next.js.">
+  <meta property="og:url" content="https://salah-derbas.vercel.app/">
+  <meta property="og:image" content="https://salah-derbas.vercel.app/assets/images/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://salah-derbas.vercel.app/">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="preload" href="assets/fonts/alexandria-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      const q = new URLSearchParams(location.search).get('lang'), d = document.documentElement;
+      const l = q || localStorage.getItem('lang') || (navigator.language || '').slice(0, 2);
+      if (l === 'ar') { d.lang = 'ar'; d.dir = 'rtl' }
+      if (localStorage.getItem('theme') === 'light') d.dataset.theme = 'light';
+    } catch (e) { }
+  </script>
 </head>
 
 <body>
-  <div id="progress"></div>
-  <div id="glow"></div><canvas id="bg"></canvas>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-github" viewBox="0 0 512 512"><path d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"/></symbol><symbol id="i-linkedin" viewBox="0 0 448 512"><path d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></symbol><symbol id="i-facebook" viewBox="0 0 320 512"><path d="M80 299.3l0 212.7 116 0 0-212.7 86.5 0 18-97.8-104.5 0 0-34.6c0-51.7 20.3-71.5 72.7-71.5 16.3 0 29.4 .4 37 1.2l0-88.7C291.4 4 256.4 0 236.2 0 129.3 0 80 50.5 80 159.4l0 42.1-66 0 0 97.8 66 0z"/></symbol><symbol id="i-instagram" viewBox="0 0 448 512"><path d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></symbol><symbol id="i-youtube" viewBox="0 0 576 512"><path d="M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z"/></symbol><symbol id="i-whatsapp" viewBox="0 0 448 512"><path d="M380.9 97.1c-41.9-42-97.7-65.1-157-65.1-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480 117.7 449.1c32.4 17.7 68.9 27 106.1 27l.1 0c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6zM325.1 300.5c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6z"/></symbol><symbol id="i-mail" viewBox="0 0 512 512"><path d="M48 64c-26.5 0-48 21.5-48 48 0 15.1 7.1 29.3 19.2 38.4l208 156c17.1 12.8 40.5 12.8 57.6 0l208-156c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48L48 64zM0 196L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-188-198.4 148.8c-34.1 25.6-81.1 25.6-115.2 0L0 196z"/></symbol><symbol id="i-phone" viewBox="0 0 512 512"><path d="M160.2 25C152.3 6.1 131.7-3.9 112.1 1.4l-5.5 1.5c-64.6 17.6-119.8 80.2-103.7 156.4 37.1 175 174.8 312.7 349.8 349.8 76.3 16.2 138.8-39.1 156.4-103.7l1.5-5.5c5.4-19.7-4.7-40.3-23.5-48.1l-97.3-40.5c-16.5-6.9-35.6-2.1-47 11.8l-38.6 47.2C233.9 335.4 177.3 277 144.8 205.3L189 169.3c13.9-11.3 18.6-30.4 11.8-47L160.2 25z"/></symbol><symbol id="i-download" viewBox="0 0 448 512"><path d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></symbol><symbol id="i-moon" viewBox="0 0 512 512"><path d="M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z"/></symbol><symbol id="i-sun" viewBox="0 0 576 512"><path d="M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z"/></symbol><symbol id="i-menu" viewBox="0 0 448 512"><path d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/></symbol><symbol id="i-out" viewBox="0 0 512 512"><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0-201.4 201.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3 448 192c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 96C35.8 96 0 131.8 0 176L0 432c0 44.2 35.8 80 80 80l256 0c44.2 0 80-35.8 80-80l0-80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 80c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l80 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 96z"/></symbol><symbol id="i-copy" viewBox="0 0 448 512"><path d="M384 336l-192 0c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l133.5 0c4.2 0 8.3 1.7 11.3 4.7l58.5 58.5c3 3 4.7 7.1 4.7 11.3L400 320c0 8.8-7.2 16-16 16zM192 384l192 0c35.3 0 64-28.7 64-64l0-197.5c0-17-6.7-33.3-18.7-45.3L370.7 18.7C358.7 6.7 342.5 0 325.5 0L192 0c-35.3 0-64 28.7-64 64l0 256c0 35.3 28.7 64 64 64zM64 128c-35.3 0-64 28.7-64 64L0 448c0 35.3 28.7 64 64 64l192 0c35.3 0 64-28.7 64-64l0-16-48 0 0 16c0 8.8-7.2 16-16 16L64 464c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l16 0 0-48-16 0z"/></symbol><symbol id="i-users" viewBox="0 0 640 512"><path d="M320 16a104 104 0 1 1 0 208 104 104 0 1 1 0-208zM96 88a72 72 0 1 1 0 144 72 72 0 1 1 0-144zM0 416c0-70.7 57.3-128 128-128 12.8 0 25.2 1.9 36.9 5.4-32.9 36.8-52.9 85.4-52.9 138.6l0 16c0 11.4 2.4 22.2 6.7 32L32 480c-17.7 0-32-14.3-32-32l0-32zm521.3 64c4.3-9.8 6.7-20.6 6.7-32l0-16c0-53.2-20-101.8-52.9-138.6 11.7-3.5 24.1-5.4 36.9-5.4 70.7 0 128 57.3 128 128l0 32c0 17.7-14.3 32-32 32l-86.7 0zM472 160a72 72 0 1 1 144 0 72 72 0 1 1 -144 0zM160 432c0-88.4 71.6-160 160-160s160 71.6 160 160l0 16c0 17.7-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32l0-16z"/></symbol><symbol id="i-school" viewBox="0 0 576 512"><path d="M0 192c0-35.3 28.7-64 64-64l64 0 127.9-115.1c18.3-16.4 46-16.4 64.2 0L448 128 512 128c35.3 0 64 28.7 64 64l0 256c0 35.3-28.7 64-64 64L64 512c-35.3 0-64-28.7-64-64L0 192zM224 376l0 88 128 0 0-88c0-22.1-17.9-40-40-40l-48 0c-22.1 0-40 17.9-40 40zm-112 8c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16l0 32c0 8.8 7.2 16 16 16l32 0zm16-144l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16zM496 384c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16l0 32c0 8.8 7.2 16 16 16l32 0zm16-144l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16zM288 256a64 64 0 1 0 0-128 64 64 0 1 0 0 128z"/></symbol><symbol id="i-card" viewBox="0 0 512 512"><path d="M0 128l0 32 512 0 0-32c0-35.3-28.7-64-64-64L64 64C28.7 64 0 92.7 0 128zm0 80L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-176-512 0zM64 360c0-13.3 10.7-24 24-24l48 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-48 0c-13.3 0-24-10.7-24-24zm144 0c0-13.3 10.7-24 24-24l64 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-64 0c-13.3 0-24-10.7-24-24z"/></symbol><symbol id="i-food" viewBox="0 0 512 512"><path d="M63.9 14.4C63.1 6.2 56.2 0 48 0s-15.1 6.2-16 14.3L17.9 149.7c-1.3 6-1.9 12.1-1.9 18.2 0 45.9 35.1 83.6 80 87.7L96 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-224.4c44.9-4.1 80-41.8 80-87.7 0-6.1-.6-12.2-1.9-18.2L223.9 14.3C223.1 6.2 216.2 0 208 0s-15.1 6.2-15.9 14.4L178.5 149.9c-.6 5.7-5.4 10.1-11.1 10.1-5.8 0-10.6-4.4-11.2-10.2L143.9 14.6C143.2 6.3 136.3 0 128 0s-15.2 6.3-15.9 14.6L99.8 149.8c-.5 5.8-5.4 10.2-11.2 10.2-5.8 0-10.6-4.4-11.1-10.1L63.9 14.4zM448 0C432 0 320 32 320 176l0 112c0 35.3 28.7 64 64 64l32 0 0 128c0 17.7 14.3 32 32 32s32-14.3 32-32l0-448c0-17.7-14.3-32-32-32z"/></symbol><symbol id="i-invoice" viewBox="0 0 384 512"><path d="M0 64C0 28.7 28.7 0 64 0L213.5 0c17 0 33.3 6.7 45.3 18.7L365.3 125.3c12 12 18.7 28.3 18.7 45.3L384 448c0 35.3-28.7 64-64 64L64 512c-35.3 0-64-28.7-64-64L0 64zm208-5.5l0 93.5c0 13.3 10.7 24 24 24L325.5 176 208 58.5zM64 88c0 13.3 10.7 24 24 24l48 0c13.3 0 24-10.7 24-24s-10.7-24-24-24L88 64C74.7 64 64 74.7 64 88zm0 96c0 13.3 10.7 24 24 24l48 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-48 0c-13.3 0-24 10.7-24 24zm112 76l0 4c-28.8 .3-52 23.7-52 52.5 0 25.7 18.5 47.6 43.9 51.8l41.7 7c6 1 10.4 6.2 10.4 12.3 0 6.9-5.6 12.5-12.5 12.5L152 400c-11 0-20 9-20 20s9 20 20 20l24 0 0 4c0 11 9 20 20 20s20-9 20-20l0-4.7c25-4.1 44-25.7 44-51.8 0-25.7-18.5-47.6-43.9-51.8l-41.7-7c-6-1-10.4-6.2-10.4-12.3 0-6.9 5.6-12.5 12.5-12.5l47.5 0c11 0 20-9 20-20s-9-20-20-20l-8 0 0-4c0-11-9-20-20-20s-20 9-20 20z"/></symbol><symbol id="i-screen" viewBox="0 0 512 512"><path d="M448 96l0 256-384 0 0-256 384 0zM64 32C28.7 32 0 60.7 0 96L0 352c0 35.3 28.7 64 64 64l144 0-16 48-72 0c-13.3 0-24 10.7-24 24s10.7 24 24 24l272 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-72 0-16-48 144 0c35.3 0 64-28.7 64-64l0-256c0-35.3-28.7-64-64-64L64 32z"/></symbol><symbol id="i-plug" viewBox="0 0 448 512"><path d="M128-32c17.7 0 32 14.3 32 32l0 96 128 0 0-96c0-17.7 14.3-32 32-32s32 14.3 32 32l0 96 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l0 64c0 95.1-69.2 174.1-160 189.3l0 66.7c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-66.7C101.2 398.1 32 319.1 32 224l0-64c-17.7 0-32-14.3-32-32S14.3 96 32 96l64 0 0-96c0-17.7 14.3-32 32-32z"/></symbol><symbol id="i-db" viewBox="0 0 448 512"><path d="M448 205.8c-14.8 9.8-31.8 17.7-49.5 24-47 16.8-108.7 26.2-174.5 26.2S96.4 246.5 49.5 229.8c-17.6-6.3-34.7-14.2-49.5-24L0 288c0 44.2 100.3 80 224 80s224-35.8 224-80l0-82.2zm0-77.8l0-48C448 35.8 347.7 0 224 0S0 35.8 0 80l0 48c0 44.2 100.3 80 224 80s224-35.8 224-80zM398.5 389.8C351.6 406.5 289.9 416 224 416S96.4 406.5 49.5 389.8c-17.6-6.3-34.7-14.2-49.5-24L0 432c0 44.2 100.3 80 224 80s224-35.8 224-80l0-66.2c-14.8 9.8-31.8 17.7-49.5 24z"/></symbol><symbol id="i-ship" viewBox="0 0 448 512"><path d="M64 32C28.7 32 0 60.7 0 96l0 64c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-64c0-35.3-28.7-64-64-64L64 32zm216 72a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm56 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0zM64 288c-35.3 0-64 28.7-64 64l0 64c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-64c0-35.3-28.7-64-64-64L64 288zm216 72a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm56 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z"/></symbol><symbol id="i-check" viewBox="0 0 448 512"><path d="M434.8 70.1c14.3 10.4 17.5 30.4 7.1 44.7l-256 352c-5.5 7.6-14 12.3-23.4 13.1s-18.5-2.7-25.1-9.3l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l101.5 101.5 234-321.7c10.4-14.3 30.4-17.5 44.7-7.1z"/></symbol><symbol id="i-ai" viewBox="0 0 576 512"><path d="M263.4-27L278.2 9.8 315 24.6c3 1.2 5 4.2 5 7.4s-2 6.2-5 7.4L278.2 54.2 263.4 91c-1.2 3-4.2 5-7.4 5s-6.2-2-7.4-5L233.8 54.2 197 39.4c-3-1.2-5-4.2-5-7.4s2-6.2 5-7.4L233.8 9.8 248.6-27c1.2-3 4.2-5 7.4-5s6.2 2 7.4 5zM110.7 41.7l21.5 50.1 50.1 21.5c5.9 2.5 9.7 8.3 9.7 14.7s-3.8 12.2-9.7 14.7l-50.1 21.5-21.5 50.1c-2.5 5.9-8.3 9.7-14.7 9.7s-12.2-3.8-14.7-9.7L59.8 164.2 9.7 142.7C3.8 140.2 0 134.4 0 128s3.8-12.2 9.7-14.7L59.8 91.8 81.3 41.7C83.8 35.8 89.6 32 96 32s12.2 3.8 14.7 9.7zM464 304c6.4 0 12.2 3.8 14.7 9.7l21.5 50.1 50.1 21.5c5.9 2.5 9.7 8.3 9.7 14.7s-3.8 12.2-9.7 14.7l-50.1 21.5-21.5 50.1c-2.5 5.9-8.3 9.7-14.7 9.7s-12.2-3.8-14.7-9.7l-21.5-50.1-50.1-21.5c-5.9-2.5-9.7-8.3-9.7-14.7s3.8-12.2 9.7-14.7l50.1-21.5 21.5-50.1c2.5-5.9 8.3-9.7 14.7-9.7zM460 0c11 0 21.6 4.4 29.5 12.2l42.3 42.3C539.6 62.4 544 73 544 84s-4.4 21.6-12.2 29.5l-88.2 88.2-101.3-101.3 88.2-88.2C438.4 4.4 449 0 460 0zM44.2 398.5L308.4 134.3 409.7 235.6 145.5 499.8C137.6 507.6 127 512 116 512s-21.6-4.4-29.5-12.2L44.2 457.5C36.4 449.6 32 439 32 428s4.4-21.6 12.2-29.5z"/></symbol><symbol id="i-up" viewBox="0 0 384 512"><path d="M214.6 9.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 109.3 160 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-370.7 105.4 105.4c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"/></symbol><symbol id="i-tasks" viewBox="0 0 512 512"><path d="M133.8 36.3c10.9 7.6 13.5 22.6 5.9 33.4l-56 80c-4.1 5.8-10.5 9.5-17.6 10.1S52 158 47 153L7 113C-2.3 103.6-2.3 88.4 7 79S31.6 69.7 41 79l19.8 19.8 39.6-56.6c7.6-10.9 22.6-13.5 33.4-5.9zm0 160c10.9 7.6 13.5 22.6 5.9 33.4l-56 80c-4.1 5.8-10.5 9.5-17.6 10.1S52 318 47 313L7 273c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l19.8 19.8 39.6-56.6c7.6-10.9 22.6-13.5 33.4-5.9zM224 96c0-17.7 14.3-32 32-32l224 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-224 0c-17.7 0-32-14.3-32-32zm0 160c0-17.7 14.3-32 32-32l224 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-224 0c-17.7 0-32-14.3-32-32zM160 416c0-17.7 14.3-32 32-32l288 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-288 0c-17.7 0-32-14.3-32-32zM64 376a40 40 0 1 1 0 80 40 40 0 1 1 0-80z"/></symbol><symbol id="i-lock" viewBox="0 0 384 512"><path d="M128 96l0 64 128 0 0-64c0-35.3-28.7-64-64-64s-64 28.7-64 64zM64 160l0-64C64 25.3 121.3-32 192-32S320 25.3 320 96l0 64c35.3 0 64 28.7 64 64l0 224c0 35.3-28.7 64-64 64L64 512c-35.3 0-64-28.7-64-64L0 224c0-35.3 28.7-64 64-64z"/></symbol><symbol id="i-cart" viewBox="0 0 640 512"><path d="M24-16C10.7-16 0-5.3 0 8S10.7 32 24 32l45.3 0c3.9 0 7.2 2.8 7.9 6.6l52.1 286.3c6.2 34.2 36 59.1 70.8 59.1L456 384c13.3 0 24-10.7 24-24s-10.7-24-24-24l-255.9 0c-11.6 0-21.5-8.3-23.6-19.7l-5.1-28.3 303.6 0c30.8 0 57.2-21.9 62.9-52.2L568.9 69.9C572.6 50.2 557.5 32 537.4 32l-412.7 0-.4-2c-4.8-26.6-28-46-55.1-46L24-16zM208 512a48 48 0 1 0 0-96 48 48 0 1 0 0 96zm224 0a48 48 0 1 0 0-96 48 48 0 1 0 0 96z"/></symbol><symbol id="i-gauge" viewBox="0 0 512 512"><path d="M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0zM288 96a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zM256 416c35.3 0 64-28.7 64-64 0-16.2-6-31.1-16-42.3l69.5-138.9c5.9-11.9 1.1-26.3-10.7-32.2s-26.3-1.1-32.2 10.7L261.1 288.2c-1.7-.1-3.4-.2-5.1-.2-35.3 0-64 28.7-64 64s28.7 64 64 64zM176 144a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zM96 288a32 32 0 1 0 0-64 32 32 0 1 0 0 64zm352-32a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"/></symbol><symbol id="i-building" viewBox="0 0 384 512"><path d="M64 0C28.7 0 0 28.7 0 64L0 448c0 35.3 28.7 64 64 64l256 0c35.3 0 64-28.7 64-64l0-384c0-35.3-28.7-64-64-64L64 0zM176 352l32 0c17.7 0 32 14.3 32 32l0 80-96 0 0-80c0-17.7 14.3-32 32-32zM96 112c0-8.8 7.2-16 16-16l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32zM240 96l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32c0-8.8 7.2-16 16-16zM96 240c0-8.8 7.2-16 16-16l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32zm144-16l32 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-32c0-8.8 7.2-16 16-16z"/></symbol><symbol id="i-badge" viewBox="0 0 384 512"><path d="M64 0C28.7 0 0 28.7 0 64L0 448c0 35.3 28.7 64 64 64l256 0c35.3 0 64-28.7 64-64l0-384c0-35.3-28.7-64-64-64L64 0zm96 352l64 0c44.2 0 80 35.8 80 80 0 8.8-7.2 16-16 16L96 448c-8.8 0-16-7.2-16-16 0-44.2 35.8-80 80-80zm-24-96a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zM152 64l80 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24z"/></symbol><symbol id="i-chart" viewBox="0 0 512 512"><path d="M32 32c17.7 0 32 14.3 32 32l0 336c0 8.8 7.2 16 16 16l400 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L80 480c-44.2 0-80-35.8-80-80L0 64C0 46.3 14.3 32 32 32zM144 224c17.7 0 32 14.3 32 32l0 64c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-64c0-17.7 14.3-32 32-32zm144-64l0 160c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-160c0-17.7 14.3-32 32-32s32 14.3 32 32zm80 32c17.7 0 32 14.3 32 32l0 96c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-96c0-17.7 14.3-32 32-32zM512 96l0 224c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-224c0-17.7 14.3-32 32-32s32 14.3 32 32z"/></symbol><symbol id="i-bag" viewBox="0 0 448 512"><path d="M160 80c0-35.3 28.7-64 64-64s64 28.7 64 64l0 48-128 0 0-48zm-48 48l-64 0c-26.5 0-48 21.5-48 48L0 384c0 53 43 96 96 96l256 0c53 0 96-43 96-96l0-208c0-26.5-21.5-48-48-48l-64 0 0-48c0-61.9-50.1-112-112-112S112 18.1 112 80l0 48zm24 48a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm152 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z"/></symbol><symbol id="i-chat" viewBox="0 0 576 512"><path d="M384 144c0 97.2-86 176-192 176-26.7 0-52.1-5-75.2-14L35.2 349.2c-9.3 4.9-20.7 3.2-28.2-4.2s-9.2-18.9-4.2-28.2l35.6-67.2C14.3 220.2 0 183.6 0 144 0 46.8 86-32 192-32S384 46.8 384 144zm0 368c-94.1 0-172.4-62.1-188.8-144 120-1.5 224.3-86.9 235.8-202.7 83.3 19.2 145 88.3 145 170.7 0 39.6-14.3 76.2-38.4 105.6l35.6 67.2c4.9 9.3 3.2 20.7-4.2 28.2s-18.9 9.2-28.2 4.2L459.2 498c-23.1 9-48.5 14-75.2 14z"/></symbol><symbol id="i-star" viewBox="0 0 576 512"><path d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"/></symbol></svg>
+  <a class="skip" href="#main" data-t="skip">Skip to content</a>
 
   <header>
     <div class="wrap nav">
-      <a href="#home" class="logo">Salah<b>.</b>Derbas</a>
-      <ul class="links" id="links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#features">Features</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#resume">Resume</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <div class="tools">
-        <button class="icon-btn" id="theme" aria-label="Toggle theme">🌙</button>
-        <button class="icon-btn" id="menu-btn" aria-label="Menu">☰</button>
-      </div>
+      <a href="#home" class="logo" data-t="name">Salah Derbas</a>
+      <nav class="links" id="links" aria-label="Main">
+        <ul>
+          <li id="pill" aria-hidden="true"></li>
+          <li><a href="#product">StepsSite</a></li>
+          <li><a href="#portfolio" data-t="nav.projects">Projects</a></li>
+          <li><a href="#ai" data-t="nav.ai">AI</a></li>
+          <li><a href="#resume" data-t="nav.exp">Experience</a></li>
+          <li><a href="#skills" data-t="nav.skills">Skills</a></li>
+          <li><a href="#contact" data-t="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="sq txt" id="lang" lang="ar" aria-label="التبديل إلى العربية">ع</button>
+      <button class="sq" id="theme" aria-label="Switch between dark and light theme"><svg class="ic moon"><use href="#i-moon"/></svg><svg class="ic sun"><use href="#i-sun"/></svg></button>
+      <button class="sq" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg class="ic"><use href="#i-menu"/></svg></button>
     </div>
+    <div id="wire" aria-hidden="true"><i></i><b></b></div>
   </header>
 
-  <a href="https://wa.me/962785204657" target="_blank" class="wa" aria-label="WhatsApp"><i
-      class="fab fa-whatsapp"></i></a>
-
-  <main>
+  <main id="main">
     <section id="home">
-      <div class="wrap hero">
-        <div>
-          <p class="hello rv">// hello, world</p>
-          <h1 class="rv" style="--d:.1s">I'm <span>Salah Derbas</span></h1>
-          <div class="role rv" style="--d:.2s"><span id="typed"></span><i></i></div>
-          <p class="lead rv" style="--d:.3s">Senior Full Stack Developer with 6+ years of experience building scalable
-            SaaS platforms, RESTful APIs and high-performance web apps. I specialize in Laravel, PHP, React.js and
-            MySQL, with strong expertise in system architecture, database optimization and payment gateway integration.
-          </p>
-          <p class="lead rv" style="--d:.35s">B2B and B2C platforms, e-commerce and enterprise dashboards, built for
-            performance, scale and clean, maintainable code.</p>
-          <div class="cta rv" style="--d:.45s">
-            <a href="#portfolio" class="btn primary"><i class="fas fa-rocket"></i> View my work</a>
-            <a href="./assets/CV/Salah-Derbas - Full Stack Developer.pdf" download class="btn"><i
-                class="fas fa-download"></i> Download resume</a>
-          </div>
-          <div class="socials rv" style="--d:.55s">
-            <a href="https://www.linkedin.com/in/salah-derbas/" target="_blank" aria-label="LinkedIn"><i
-                class="fab fa-linkedin-in"></i></a>
-            <a href="https://github.com/SalahDerbas" target="_blank" aria-label="GitHub"><i
-                class="fab fa-github"></i></a>
-            <a href="https://www.facebook.com/salah.drbas.1" target="_blank" aria-label="Facebook"><i
-                class="fab fa-facebook-f"></i></a>
-            <a href="https://www.instagram.com/salahdrbas/" target="_blank" aria-label="Instagram"><i
-                class="fab fa-instagram"></i></a>
-            <a href="https://www.youtube.com/@SalahDerbas" target="_blank" aria-label="YouTube"><i
-                class="fab fa-youtube"></i></a>
-          </div>
-        </div>
-        <div class="term" id="tilt">
-          <div class="term-bar"><i></i><i></i><i></i><span>GET /api/developer/salah</span></div>
-          <pre id="term"></pre>
-        </div>
-      </div>
-    </section>
-
-    <div class="wrap">
-      <div class="stats">
-        <div class="stat rv"><b data-n="6">0</b><span>Years of experience</span></div>
-        <div class="stat rv" style="--d:.1s"><b data-n="40">0</b><span>Projects delivered</span></div>
-        <div class="stat rv" style="--d:.2s"><b data-n="20">0</b><span>Happy clients</span></div>
-      </div>
-    </div>
-
-    <section id="features">
+      <canvas id="net" aria-hidden="true"></canvas>
       <div class="wrap">
-        <div class="sec-head rv">
-          <h2>What I do</h2>
-          <p>The core skills and responsibilities I bring to every product.</p>
-        </div>
-        <div class="grid4">
-          <div class="card rv">
-            <div class="ico">💻</div>
-            <h4>Software Engineering</h4>
-            <p>Design, development, testing and maintenance of software, applying engineering principles to build
-              solutions for end users.</p>
+        <h1 id="name">Salah Derbas</h1>
+        <div class="hero">
+          <div>
+            <p class="role"><span data-t="hero.role">AI software engineer. I build</span> <b id="typed">SaaS platforms</b></p>
+            <p class="lead" data-t="hero.lead">I build complete products and put AI to work inside them: Laravel and Node.js on the server, React and Next.js on the screen, and models from Claude and OpenAI. 6+ years, over 40 projects, more than 20 clients.</p>
+            <div class="cta">
+              <a href="#portfolio" class="btn main mag" data-t="hero.work">See my projects</a>
+              <a href="assets/CV/Salah-Derbas-CV.pdf" id="cv" download class="btn mag"><svg class="ic"><use href="#i-download"/></svg><span data-t="hero.cv">Download resume</span></a>
+            </div>
+            <div class="soc">
+              <a href="https://github.com/SalahDerbas" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic"><use href="#i-github"/></svg></a>
+              <a href="https://www.linkedin.com/in/salah-derbas/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic"><use href="#i-linkedin"/></svg></a>
+              <a href="https://www.facebook.com/salah.drbas.1" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic"><use href="#i-facebook"/></svg></a>
+              <a href="https://www.instagram.com/salahdrbas/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-instagram"/></svg></a>
+              <a href="https://www.youtube.com/@SalahDerbas" target="_blank" rel="noopener" aria-label="YouTube"><svg class="ic"><use href="#i-youtube"/></svg></a>
+            </div>
           </div>
-          <div class="card rv" style="--d:.1s">
-            <div class="ico">🌐</div>
-            <h4>Full Stack Developer</h4>
-            <p>Full stack apps with Laravel, Node.js, MySQL, Spring Boot, React, Vue, Bootstrap, Firebase and Ajax.</p>
-          </div>
-          <div class="card rv" style="--d:.2s">
-            <div class="ico">🗄️</div>
-            <h4>Backend Developer</h4>
-            <p>Backend development and maintenance: databases, servers, APIs, payment gateways and applications.</p>
-          </div>
-          <div class="card rv" style="--d:.3s">
-            <div class="ico">🎨</div>
-            <h4>Frontend Developer</h4>
-            <p>Fast, responsive interfaces with HTML, CSS, React.js, Bootstrap, TypeScript, Ajax and JavaScript.</p>
+          <div class="ask">
+            <p class="q" id="askQ"></p>
+            <div class="a" id="askA" aria-live="polite"></div>
+            <div class="chips" id="chips"></div>
+            <form id="askF">
+              <label class="vh" for="askI" data-t="ask.label">Ask about my work</label>
+              <input id="askI" autocomplete="off" maxlength="160" placeholder="Ask about my work">
+              <button aria-label="Ask" id="askB"><svg class="ic"><use href="#i-up"/></svg></button>
+            </form>
+            <p class="note" data-t="ask.note">I wrote these answers myself. No AI model runs here.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="portfolio">
+    <div class="strip" dir="ltr" aria-hidden="true"><div class="row" id="row"></div></div>
+
+    <section id="product" class="sec">
       <div class="wrap">
-        <div class="sec-head rv">
-          <h2>Selected projects</h2>
-          <p>Production platforms and side projects. Open GitHub or Live to explore each one.</p>
+        <div class="prod">
+          <div class="ptx">
+            <h2 data-t="p.h">My top personal project: StepsSite</h2>
+            <p class="big" data-t="p.big">A QR menu platform for restaurants and cafés. I design it, build it and run it.</p>
+            <ul class="pts">
+              <li data-t="p.1">Guests scan, browse and order from the browser. No app to install.</li>
+              <li data-t="p.2">Owners change a price once and every table sees it.</li>
+              <li data-t="p.3">Menus and dashboard in Arabic and English.</li>
+              <li data-t="p.4">Coming soon: an AI assistant that imports a paper menu from a photo and answers guests from the menu.</li>
+            </ul>
+            <a class="btn mag" href="https://stepssite.com/" target="_blank" rel="noopener" data-t="p.go">Visit stepssite.com</a>
+          </div>
+          <div class="demo" id="demo">
+            <div class="phone"><div class="scr">
+              <p class="cafe" data-t="d.cafe">Demo café</p>
+              <ul id="items"></ul>
+            </div></div>
+            <div class="kit">
+              <button id="price" data-t="d.price">Change a price</button>
+              <div class="col" data-s="0"><h3 data-t="d.new">New</h3><div></div></div>
+              <div class="col" data-s="1"><h3 data-t="d.prep">Preparing</h3><div></div></div>
+              <div class="col" data-s="2"><h3 data-t="d.ready">Ready</h3><div></div></div>
+            </div>
+          </div>
         </div>
-        <div class="filters rv" id="filters">
-          <button class="chip on" data-f="all">All</button><button class="chip" data-f="Full Stack">Full
-            Stack</button><button class="chip" data-f="Backend">Backend</button>
-        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="sec" style="padding-top:20px">
+      <div class="wrap">
+        <h2 data-t="w.h">Projects</h2>
         <div id="grid"></div>
       </div>
     </section>
 
-    <section id="resume">
-      <div class="wrap">
-        <div class="sec-head rv">
-          <h2>Experience &amp; education</h2>
-          <p>From university in Damascus to building platforms for clients across the Middle East.</p>
-        </div>
-        <div class="tl">
-          <div class="job rv"><em>March 2025 – Present</em>
-            <h4>Full Stack Developer</h4>
-            <p>CSP, Saudi/Riyadh</p>
-          </div>
-          <div class="job rv"><em>April 2023 – May 2025</em>
-            <h4>Full Stack Developer</h4>
-            <p>Media World, Jordan/Amman</p>
-          </div>
-          <div class="job rv"><em>September 2022 – March 2023</em>
-            <h4>Backend Developer</h4>
-            <p>Geel Tech, Jordan/Amman</p>
-          </div>
-          <div class="job rv"><em>July 2021 – July 2022</em>
-            <h4>Frontend Developer</h4>
-            <p>TandraTech, Syria/Damascus</p>
-          </div>
-          <div class="job rv"><em>September 2020 – March 2021</em>
-            <h4>Backend Developer</h4>
-            <p>StorexWeb, Syria/Damascus</p>
-          </div>
-          <div class="job rv"><em>2020 – Present</em>
-            <h4>Freelancer</h4>
-            <p>Jordan/Amman – Syria/Damascus</p>
-          </div>
-          <div class="job rv"><em>Oct 2015 – Jul 2021</em>
-            <h4>Bachelor's Degree in Software Engineering</h4>
-            <p>University of Damascus</p>
-          </div>
+    <section id="ai" class="sec">
+      <div class="wrap two">
+        <div class="orb" id="orb" aria-hidden="true"><div class="core"><img src="assets/images/logo.png" alt=""></div><div class="ring r1"></div><div class="ring r2"></div></div>
+        <div>
+          <h2 data-t="ai.h">AI is part of how I work</h2>
+          <dl class="aid">
+            <div><dt data-t="ai.1h">Inside the products</dt><dd data-t="ai.1">In Banai, Claude drafts product specifications from text, photos and PDF files, and OpenAI creates the product images.</dd></div>
+            <div><dt data-t="ai.2h">While I write code</dt><dd data-t="ai.2">Claude Code, Codex, Cursor and GitHub Copilot help me plan, write and refactor.</dd></div>
+            <div><dt data-t="ai.3h">When I compare solutions</dt><dd data-t="ai.3">ChatGPT, Gemini, DeepSeek and Kimi give me a second opinion.</dd></div>
+            <div><dt data-t="ai.4h">Before anything ships</dt><dd data-t="ai.4">I read it, test it and answer for it.</dd></div>
+          </dl>
         </div>
       </div>
     </section>
 
-    <section id="skills">
+    <section id="features" class="sec">
       <div class="wrap">
-        <div class="sec-head rv">
-          <h2>Toolbox</h2>
-          <p>The languages, frameworks and tools I use every day.</p>
-        </div>
-        <div class="skills">
-          <div class="card rv">
-            <h4>Languages</h4>
-            <div class="pills"><span class="pill"><i class="devicon-php-plain"></i>PHP</span><span class="pill"><i
-                  class="devicon-javascript-plain"></i>JavaScript</span><span class="pill"><i
-                  class="devicon-typescript-plain"></i>TypeScript</span><span class="pill"><i
-                  class="devicon-ruby-plain"></i>Ruby</span></div>
-          </div>
-          <div class="card rv" style="--d:.1s">
-            <h4>Back-End</h4>
-            <div class="pills"><span class="pill"><i class="devicon-laravel-original"></i>Laravel</span><span
-                class="pill"><i class="devicon-nodejs-plain"></i>Node.js</span><span class="pill"><i
-                  class="devicon-spring-original"></i>Spring Boot</span><span class="pill">🔗 REST API</span><span
-                class="pill">💳 Payment gateways</span></div>
-          </div>
-          <div class="card rv">
-            <h4>Databases</h4>
-            <div class="pills"><span class="pill"><i class="devicon-mysql-plain"></i>MySQL</span><span class="pill">🗄
-                SQL</span><span class="pill"><i class="devicon-firebase-plain"></i>Firebase</span></div>
-          </div>
-          <div class="card rv" style="--d:.1s">
-            <h4>Front-End</h4>
-            <div class="pills"><span class="pill"><i class="devicon-html5-plain"></i>HTML5</span><span class="pill"><i
-                  class="devicon-css3-plain"></i>CSS3</span><span class="pill"><i
-                  class="devicon-bootstrap-plain"></i>Bootstrap</span><span class="pill"><i
-                  class="devicon-vuejs-plain"></i>Vue</span><span class="pill"><i
-                  class="devicon-react-original"></i>React</span></div>
-          </div>
-          <div class="card wide rv">
-            <h4>Tools</h4>
-            <div class="pills"><span class="pill"><i class="devicon-git-plain"></i>Git</span><span class="pill"><i
-                  class="devicon-github-original"></i>GitHub</span><span class="pill"><i
-                  class="devicon-bitbucket-plain"></i>BitBucket</span><span class="pill"><i
-                  class="devicon-postman-plain"></i>Postman</span><span class="pill"><i
-                  class="devicon-vscode-plain"></i>VS Code</span><span class="pill"><i
-                  class="devicon-phpstorm-plain"></i>PHPStorm</span><span class="pill"><i
-                  class="devicon-jira-plain"></i>Jira</span><span class="pill"><i
-                  class="devicon-trello-plain"></i>Trello</span><span class="pill"><i
-                  class="devicon-linux-plain"></i>Linux</span><span class="pill"><i
-                  class="devicon-docker-plain"></i>Docker</span><span class="pill"><i
-                  class="devicon-jenkins-line"></i>Jenkins</span></div>
-          </div>
-          <div class="card rv">
-            <h4>Real-Time</h4>
-            <div class="pills"><span class="pill">⚡ Livewire</span><span class="pill">📡 Ajax</span></div>
-          </div>
-          <div class="card rv" style="--d:.1s">
-            <h4>Testing</h4>
-            <div class="pills"><span class="pill"><i class="devicon-jest-plain"></i>Jest</span><span class="pill">🧪
-                Unit testing</span></div>
-          </div>
-        </div>
+        <h2 data-t="f.h">I build the whole path</h2>
+        <p class="sub" data-t="f.sub">Follow one order from the customer's tap to the reply. I design, build, test and maintain every step.</p>
+        <ol class="pipe" id="pipe">
+          <li><button aria-label="Interface"><svg class="ic"><use href="#i-screen"/></svg></button><h3 data-t="f.1h">Interface</h3><p data-t="f.1">Responsive screens with React, Next.js, Vue and TypeScript.</p></li>
+          <li><button aria-label="API"><svg class="ic"><use href="#i-plug"/></svg></button><h3 data-t="f.2h">API</h3><p data-t="f.2">REST services in Laravel, Node.js and Express, with authentication and roles.</p></li>
+          <li><button aria-label="AI"><svg class="ic"><use href="#i-ai"/></svg></button><h3 data-t="f.3h">AI</h3><p data-t="f.3">Claude and OpenAI models that read, draft and generate.</p></li>
+          <li><button aria-label="Data"><svg class="ic"><use href="#i-db"/></svg></button><h3 data-t="f.4h">Data</h3><p data-t="f.4">MySQL and MongoDB. One query rewrite made a system 40% faster.</p></li>
+          <li><button aria-label="Payment"><svg class="ic"><use href="#i-card"/></svg></button><h3 data-t="f.5h">Payment</h3><p data-t="f.5">PayPal, PayMob, Tap and Visa.</p></li>
+          <li><button aria-label="Release"><svg class="ic"><use href="#i-ship"/></svg></button><h3 data-t="f.6h">Release</h3><p data-t="f.6">Docker, Jenkins and Linux servers, then upkeep after launch.</p></li>
+          <li id="pkt" aria-hidden="true">tap: Order</li>
+        </ol>
       </div>
     </section>
 
-    <section id="contact">
+    <section id="resume" class="sec">
       <div class="wrap">
-        <div class="sec-head rv">
-          <h2>Let's build something</h2>
-          <p>Open to freelance projects, full-time roles and long-term collaborations worldwide.</p>
+        <h2 data-t="r.h">Experience and education</h2>
+        <p class="sub" data-t="r.sub">My company roles on one line, with my freelance work as a branch beside it.</p>
+        <ol class="git" id="git"></ol>
+      </div>
+    </section>
+
+    <section id="skills" class="sec">
+      <div class="wrap">
+        <h2 data-t="s.h">Toolbox</h2>
+        <p class="sub" data-t="s.sub">The languages, frameworks and AI tools I work with.</p>
+        <div class="cats" id="cats"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="sec">
+      <div class="wrap">
+        <h2 data-t="c.h">Let's build something</h2>
+        <p class="sub" data-t="c.sub">I am open to freelance projects, full-time roles and long-term collaborations worldwide.</p>
+        <div class="mail">
+          <a href="mailto:salahdrbas1@gmail.com" dir="ltr">salahdrbas1@gmail.com</a>
+          <button class="btn mag" id="copy"><svg class="ic"><use href="#i-copy"/></svg><span aria-live="polite" data-t="c.copy">Copy email</span></button>
         </div>
-        <div class="contact">
-          <a class="rv" href="mailto:salahdrbas1@gmail.com"><i class="fas fa-envelope"></i>Send me an email</a>
-          <a class="rv" style="--d:.05s" href="tel:+962785204657"><i class="fas fa-phone-alt"></i>Call me</a>
-          <a class="rv" style="--d:.1s" href="https://wa.me/962785204657" target="_blank"><i
-              class="fab fa-whatsapp"></i>WhatsApp me</a>
-          <a class="rv" href="https://github.com/SalahDerbas" target="_blank"><i class="fab fa-github"></i>GitHub</a>
-          <a class="rv" style="--d:.05s" href="https://web.facebook.com/salah.drbas.1" target="_blank"><i
-              class="fab fa-facebook-f"></i>Facebook</a>
-          <a class="rv" style="--d:.1s" href="https://www.linkedin.com/in/salah-derbas/" target="_blank"><i
-              class="fab fa-linkedin-in"></i>LinkedIn</a>
+        <div class="cta">
+          <a class="btn mag" href="https://wa.me/962785204657" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg><span data-t="c.wa">Message on WhatsApp</span></a>
+          <a class="btn mag" href="tel:+962785204657"><svg class="ic"><use href="#i-phone"/></svg><span dir="ltr">+962 78 520 4657</span></a>
+          <a class="btn mag" href="https://www.linkedin.com/in/salah-derbas/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-linkedin"/></svg>LinkedIn</a>
+          <a class="btn mag" href="https://github.com/SalahDerbas" target="_blank" rel="noopener"><svg class="ic"><use href="#i-github"/></svg>GitHub</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="wrap">© <span id="year"></span> Salah Derbas. Scalable systems, clean architecture.</div>
+    <div class="fwire" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="fgrid">
+        <div>
+          <img src="assets/images/logo.png" alt="" width="50" height="50">
+          <p class="frole" data-t="ft.role">AI Software Engineer and Senior Full Stack Developer. Open to new projects.</p>
+          <p class="fclock"><span data-t="ft.time">Time now in Amman</span> <b id="clock" dir="ltr"></b></p>
+        </div>
+        <nav aria-labelledby="f1">
+          <h3 id="f1" data-t="ft.site">Site</h3>
+          <a href="#portfolio" data-t="nav.projects">Projects</a>
+          <a href="#ai" data-t="nav.ai">AI</a>
+          <a href="#resume" data-t="nav.exp">Experience</a>
+          <a href="#skills" data-t="nav.skills">Skills</a>
+        </nav>
+        <nav aria-labelledby="f2">
+          <h3 id="f2" data-t="ft.work">Work</h3>
+          <a href="https://stepssite.com/" target="_blank" rel="noopener">StepsSite</a>
+          <a href="https://3abeego.com/" target="_blank" rel="noopener">3abeeGO</a>
+          <a href="https://3abee.com/" target="_blank" rel="noopener">3abee</a>
+          <a href="https://banai.ai/" target="_blank" rel="noopener">Banai AI</a>
+        </nav>
+        <nav aria-labelledby="f3">
+          <h3 id="f3" data-t="ft.me">Contact</h3>
+          <a href="mailto:salahdrbas1@gmail.com" data-t="ft.mail">Email</a>
+          <a href="https://wa.me/962785204657" target="_blank" rel="noopener" data-t="ft.wa">WhatsApp</a>
+          <a href="https://www.linkedin.com/in/salah-derbas/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/SalahDerbas" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <p class="sign" id="sign" aria-hidden="true"></p>
+      <div class="fend">
+        <span>© <span id="year">2026</span> <span data-t="name">Salah Derbas</span>, <span data-t="c.city">Amman, Jordan</span></span>
+        <a class="up" href="#home"><span data-t="ft.top">Back to top</span><svg class="ic"><use href="#i-up"/></svg></a>
+      </div>
+    </div>
   </footer>
 
-  <script>
-    const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], root = document.documentElement;
-    const rm = matchMedia('(prefers-reduced-motion:reduce)').matches;
-    $('#year').textContent = new Date().getFullYear();
+  <a href="https://wa.me/962785204657" target="_blank" rel="noopener" class="wa" id="wa" aria-label="WhatsApp"><svg class="ic"><use href="#i-whatsapp"/></svg></a>
 
-    /* theme + menu */
-    try { if (localStorage.getItem('theme') === 'light') { root.dataset.theme = 'light'; $('#theme').textContent = '☀️' } } catch (e) { }
-    $('#theme').onclick = () => { const l = root.dataset.theme === 'dark'; root.dataset.theme = l ? 'light' : 'dark'; $('#theme').textContent = l ? '☀️' : '🌙'; try { localStorage.setItem('theme', root.dataset.theme) } catch (e) { } };
-    $('#menu-btn').onclick = () => $('#links').classList.toggle('open');
-    $$('#links a').forEach(a => a.onclick = () => $('#links').classList.remove('open'));
+  <div class="toast" id="toast" role="status"></div>
 
-    /* scroll progress + active link + cursor glow */
-    const secs = $$('main section'), lnk = $$('#links a');
-    addEventListener('scroll', () => {
-      const h = root.scrollHeight - innerHeight; $('#progress').style.width = (scrollY / h * 100) + '%';
-      let cur = 'home'; secs.forEach(s => { if (scrollY >= s.offsetTop - 160) cur = s.id });
-      lnk.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + cur));
-    }, { passive: true });
-    addEventListener('pointermove', e => { const g = $('#glow'); g.style.left = e.clientX + 'px'; g.style.top = e.clientY + 'px' });
-
-    /* typed roles */
-    const roles = ['Full Stack Developer' ,'Software Engineer', 'Backend Engineer', 'Laravel & PHP Architect',  'API & Payments Specialist'];
-    let ri = 0, ci = 0, del = false;
-    (function type() {
-      const w = roles[ri]; $('#typed').textContent = w.slice(0, ci);
-      if (!del && ci === w.length) { del = true; return setTimeout(type, 1400) }
-      if (del && ci === 0) { del = false; ri = (ri + 1) % roles.length }
-      ci += del ? -1 : 1; setTimeout(type, del ? 35 : 75);
-    })();
-
-    /* hero terminal: typed JSON */
-    const json = `{
-  <span class="k">"name"</span>: <span class="s">"Salah Derbas"</span>,
-  <span class="k">"role"</span>: <span class="s">"Senior Full Stack Developer"</span>,
-  <span class="k">"experience"</span>: <span class="n">"6+ years"</span>,
-  <span class="k">"stack"</span>: [<span class="s">"Laravel"</span>, <span class="s">"PHP"</span>, <span class="s">"React"</span>, <span class="s">"MySQL"</span>],
-  <span class="k">"strengths"</span>: [
-    <span class="s">"SaaS platforms"</span>,
-    <span class="s">"REST APIs"</span>,
-    <span class="s">"Payment gateways"</span>,
-    <span class="s">"DB optimization"</span>
-  ],
-  <span class="k">"projects"</span>: <span class="n">40</span>,
-  <span class="k">"available"</span>: <span class="n">true</span>
-}`;
-    (function () {
-      const el = $('#term'); if (rm) { el.innerHTML = json; return }
-      const tmp = document.createElement('div'); tmp.innerHTML = json; const total = tmp.textContent.length;
-      let n = 0; (function step() {
-        n += 2; let out = '', cnt = 0, i = 0;
-        // reveal by visible characters while preserving tags
-        const tokens = json.split(/(<[^>]+>)/); const open = [];
-        for (const t of tokens) {
-          if (t.startsWith('<')) { out += t; t.startsWith('</') ? open.pop() : open.push(1) }
-          else { const take = Math.min(t.length, n - cnt); out += t.slice(0, Math.max(take, 0)); cnt += t.length; if (cnt >= n) break }
-        }
-        out += '</span>'.repeat(open.length);
-        el.innerHTML = out + '<span class="c">▌</span>';
-        if (n < total) setTimeout(step, 28); else el.innerHTML = json;
-      })();
-    })();
-
-    /* reveal + counters */
-    const io = new IntersectionObserver(es => es.forEach(e => {
-      if (!e.isIntersecting) return; e.target.classList.add('show'); io.unobserve(e.target);
-      const b = e.target.querySelector('[data-n]');
-      if (b) { const t = +b.dataset.n, t0 = performance.now(); (function a(now) { const p = Math.min((now - t0) / 1800, 1); b.textContent = '+' + Math.floor((1 - Math.pow(1 - p, 3)) * t); if (p < 1) requestAnimationFrame(a); else b.textContent = '+' + t })(t0) }
-    }), { threshold: .15 });
-    const observeRv = () => $$('.rv:not(.seen)').forEach(el => { el.classList.add('seen'); io.observe(el) });
-
-    /* spotlight + 3D tilt on cards */
-    function fx(card) {
-      card.addEventListener('pointermove', e => {
-        const r = card.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
-        card.style.setProperty('--mx', x + 'px'); card.style.setProperty('--my', y + 'px');
-        if (!rm && card.classList.contains('proj')) card.style.transform = `perspective(900px) rotateX(${(.5 - y / r.height) * 8}deg) rotateY(${(x / r.width - .5) * 8}deg) translateY(-6px)`;
-      });
-      card.addEventListener('pointerleave', () => card.style.transform = '');
-    }
-
-    /* portfolio: [category, title, image, description, tech, live, github] */
-    const P = [
-      ['Full Stack', 'StepsSite - QR', 'StepsSite.png', 'QR-based digital menu system so customers can browse and order from their phones.', 'Laravel,MySQL,REST API,Bootstrap', 'https://stepssite.com/', 'https://github.com/SalahDerbas'],
-      ['Full Stack', '3abeeGO - eSIM Platform', '3abeego.webp', 'eSIM management with automated activation workflows and multi-country packages.', 'Laravel,MySQL,REST API', 'https://3abeego.com/', 'https://github.com/SalahDerbas'],
-      ['Full Stack', '3abee - Digital Cards Platform', '3abee.png', 'B2B/B2C platform selling digital cards and products, with an admin dashboard and API integrations.', 'Laravel,MySQL,REST API,JavaScript', 'https://3abee.com/', 'https://github.com/SalahDerbas'],
-      ['Full Stack', 'CSP - Construction Specification', 'csp.svg', 'Platform for contractors and consultants to manage contracts and projects.', 'Laravel,MySQL,REST API,Bootstrap', 'https://csp.sa/', 'https://github.com/SalahDerbas'],
-      ['Backend', 'Hafiza & Fursan', 'Hafiza_Fursan.png', 'Educational platform connecting admins, students and teachers.', 'Laravel,PHP,MySQL,REST API', 'https://hafatha.com/', 'https://github.com/SalahDerbas'],
-      ['Backend', 'Mazadak - Auction Platform', 'mazadak.png', 'Auction workflows, multi-user bidding and payment integration.', 'Laravel,PHP,MySQL,REST API', 'https://b2b.mazadak.sa/', 'https://github.com/SalahDerbas'],
-      ['Backend', 'BioFood - Ordering System', 'bio.png', 'APIs for online food ordering, invoices and real-time updates for the mobile app.', 'Laravel,MySQL,REST API', 'http://biofood.website/', 'https://github.com/SalahDerbas'],
-      ['Full Stack', 'Mueeen', 'mueeen.png', 'Cloud platform providing remote access to computing resources.', 'Laravel,PHP,MySQL,REST API', 'https://mueeen.com/', 'https://github.com/SalahDerbas'],
-      ['Full Stack', 'FCNS - Management System', 'FCNS.png', 'Content management and reporting dashboards with user census tracking.', 'Laravel,jQuery,AJAX,MySQL', 'https://fncs-jo.com/', 'https://github.com/SalahDerbas'],
-      ['Full Stack', 'AlAndalus', 'AlAndalus.jpg', 'Cloud platform and mobile app connecting students and teachers.', 'Laravel,PHP,MySQL,REST API', 'https://soraat.com/', 'https://github.com/SalahDerbas'],
-      ['Backend', 'Haanot E-commerce', 'hannot.webp', 'Online store selling gold products.', 'Laravel,PHP,MySQL,REST API', 'https://haanot.com/', 'https://github.com/SalahDerbas'],
-      ['Backend', 'HR Management API', 'HR.png', 'RESTful API for HR operations, authentication, roles and permissions.', 'Laravel,MySQL,REST API', '#', 'https://github.com/SalahDerbas/HR'],
-      ['Full Stack', 'School Management System', 'schools.webp', 'School platform for admins, teachers, students and parents.', 'Laravel,MySQL,Bootstrap', '#', 'https://github.com/SalahDerbas/School'],
-      ['Full Stack', 'Payment Gateways Integration', 'Payment-Gateway.png', 'Unified abstraction over PayPal, PayMob and Tap payment providers.', 'Laravel,MySQL,REST API', '#', 'https://github.com/SalahDerbas/Payment-Gateways'],
-      ['Full Stack', 'Restaurant Management System', 'Rest.jpeg', 'Reservations, cashier operations, products and invoices.', 'Laravel,jQuery,AJAX,MySQL,Bootstrap', '#', 'https://github.com/SalahDerbas/RestManagementSystem'],
-      ['Full Stack', 'Invoice Management System', 'invoice.png', 'Invoice tracking and categorization with role-based permissions and reports.', 'Laravel,jQuery,AJAX,MySQL,Bootstrap', '#', 'https://github.com/SalahDerbas/Invoicing_bill']
-    ];
-    const grid = $('#grid');
-    P.forEach(([cat, title, img, desc, tech, live, gh], i) => {
-      const d = document.createElement('article'); d.className = 'card proj rv'; d.dataset.cat = cat; d.style.setProperty('--d', (i % 3) * .08 + 's');
-      d.innerHTML = `<div class="shot"><img src="./assets/images/projects/${img}" alt="${title}" loading="lazy"></div>
-  <div class="body"><small>${cat}</small><h4>${title}</h4><p>${desc}</p>
-  <div class="tags">${tech.split(',').map(t => `<span>${t}</span>`).join('')}</div>
-  <div class="links2"><a href="${gh}" target="_blank"><i class="fab fa-github"></i> GitHub</a><a class="live${live === '#' ? ' off' : ''}" href="${live}" target="_blank">Live</a></div></div>`;
-      d.querySelector('img').onerror = function () { this.parentNode.textContent = title[0] };
-      grid.appendChild(d);
-    });
-    $$('.card').forEach(fx);
-    $$('.chip').forEach(c => c.onclick = () => {
-      $$('.chip').forEach(x => x.classList.remove('on')); c.classList.add('on');
-      $$('.proj').forEach(p => { const ok = c.dataset.f === 'all' || p.dataset.cat === c.dataset.f; p.classList.toggle('hide', !ok); if (ok) { p.classList.remove('show'); requestAnimationFrame(() => p.classList.add('show')) } });
-    });
-    observeRv();
-
-    /* particle network background */
-    (function () {
-      if (rm) return; const c = $('#bg'), x = c.getContext('2d'); let w, h, pts = [];
-      const size = () => { w = c.width = innerWidth; h = c.height = innerHeight; pts = Array.from({ length: Math.min(70, w / 18) }, () => ({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - .5) * .4, vy: (Math.random() - .5) * .4 })) };
-      size(); addEventListener('resize', size);
-      (function draw() {
-        x.clearRect(0, 0, w, h);
-        pts.forEach((p, i) => {
-          p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1;
-          x.fillStyle = 'rgba(255,127,0,.8)'; x.beginPath(); x.arc(p.x, p.y, 1.8, 0, 7); x.fill();
-          for (let j = i + 1; j < pts.length; j++) {
-            const q = pts[j], d = Math.hypot(p.x - q.x, p.y - q.y);
-            if (d < 130) { x.strokeStyle = `rgba(255,127,0,${.18 * (1 - d / 130)})`; x.beginPath(); x.moveTo(p.x, p.y); x.lineTo(q.x, q.y); x.stroke() }
-          }
-        });
-        requestAnimationFrame(draw);
-      })();
-    })();
-  </script>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 
 </html>
